@@ -2,9 +2,16 @@
 import { createClient } from "@supabase/supabase-js";
 import { SavedReport } from "../types";
 
-// The Supabase URL for project nmngzjrrysjzuxfcklrk
-const supabaseUrl = "https://nmngzjrrysjzuxfcklrk.supabase.co";
-const supabaseKey = process.env.SUPABASE_KEY || "";
+// Supabase project nmngzjrrysjzuxfcklrk.
+// NOTE: this previously read `process.env.SUPABASE_KEY`, which is never
+// set by Vite — the actual build-time variables are VITE_SUPABASE_URL and
+// VITE_SUPABASE_ANON_KEY (see .env.example). That name mismatch meant
+// `supabaseKey` was always an empty string and `supabase` was always
+// `null`, so every function below silently no-op'd. Reading Vite's native
+// `import.meta.env.VITE_*` here fixes that without needing the
+// `define: { 'process.env.SUPABASE_KEY': ... }` shim in vite.config.ts.
+const supabaseUrl = import.meta.env.VITE_SUPABASE_URL || "https://nmngzjrrysjzuxfcklrk.supabase.co";
+const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY || "";
 
 export const supabase = supabaseKey
 	? createClient(supabaseUrl, supabaseKey)
