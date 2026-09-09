@@ -7,9 +7,12 @@ export default defineConfig({
   define: {
     // Only expose specific env variables, not the entire process.env
     'process.env.API_KEY': JSON.stringify(process.env.API_KEY || ''),
-    'process.env.SUPABASE_KEY': JSON.stringify(process.env.SUPABASE_KEY || ''),
-    // Map Vite env to process.env for Firebase/Supabase SDKs
+    // Supabase now reads Vite's native import.meta.env.VITE_SUPABASE_*
+    // directly (see services/supabase.ts) — no process.env shim needed.
     global: 'globalThis',
+  },
+  optimizeDeps: {
+    exclude: ['@tensorflow/tfjs', '@tensorflow/tfjs-tflite']
   },
   build: {
     outDir: 'dist',
