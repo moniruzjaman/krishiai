@@ -51,7 +51,7 @@ const FAQ_DATA = [
   },
   {
     category: 'analyzer',
-    question: "Krishi AI কীভাবে ফসলের রোগ শনাক্ত করে?",
+    question: "কৃষি প্রজ্ঞা কীভাবে ফসলের রোগ শনাক্ত করতে সহায়তা করে?",
     answer: "আমাদের এআই সিস্টেম আন্তর্জাতিকভাবে স্বীকৃত CABI এবং বিএআরআই (https://m.baritechnology.org/) এর ডিজিটাল ডাটাবেস অনুসরণ করে। এটি আপনার আপলোড করা ছবির লক্ষণগুলো বিশ্লেষণ করে সম্ভাব্য রোগ বা পোকা শনাক্ত করে।",
     source: "CABI & BARI"
   },
@@ -304,7 +304,7 @@ const FAQ: React.FC<FAQProps> = ({ onShowFeedback, onBack }) => {
       </div>
 
       <div className="mt-12 text-center pb-8 opacity-40">
-        <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em]">Krishi AI Knowledge Core v2.9 • Source Integrity Protocol Active</p>
+        <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em]">কৃষি প্রজ্ঞা • জ্ঞানভিত্তিক সহায়তা | উৎস যাচাই নীতি সক্রিয়</p>
       </div>
     </div>
   );
