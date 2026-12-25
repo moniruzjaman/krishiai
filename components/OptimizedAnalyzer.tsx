@@ -176,7 +176,7 @@ const OptimizedAnalyzer: React.FC<OptimizedAnalyzerProps> = ({
 					lang === "bn"
 						? "এআই স্ক্যানার বর্তমানে উপলব্ধ নয়। দয়া করে স্থানীয় কৃষি প্রসারণ অফিসের সাথে যোগাযোগ করুন।"
 						: "AI Scanner is currently unavailable. Please contact your local agricultural extension office.",
-				officialSource: "Krishi AI Fallback System",
+				officialSource: "কৃষি প্রজ্ঞা সহায়ক বিশ্লেষণ ব্যবস্থা",
 				groundingChunks: [],
 			};
 			setResult(fallbackResult);
