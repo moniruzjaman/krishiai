@@ -18,7 +18,7 @@ const About: React.FC<AboutProps> = ({ onNavigate, onBack }) => {
   useEffect(() => {
     const fetchNarrative = async () => {
       try {
-        const res = await searchAgriculturalInfo("Write a brief, inspirational 3-sentence summary in Bangla about how AI like Krishi AI is transforming farming in Bangladesh for a better future.");
+        const res = await searchAgriculturalInfo("Write a brief, inspirational 3-sentence summary in Bangla about how কৃষি প্রজ্ঞা (Krishi Proggya), a farmer-first agricultural knowledge and advisory platform, is helping transform farming in Bangladesh for a better future.");
         setAiNarrative(res.text);
       } catch (e) {
         setAiNarrative("আমাদের লক্ষ্য হলো আধুনিক প্রযুক্তির মাধ্যমে বাংলাদেশের কৃষকদের জীবনমান উন্নত করা এবং বিজ্ঞানভিত্তিক চাষাবাদের প্রসার ঘটানো।");
