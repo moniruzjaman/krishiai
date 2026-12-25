@@ -752,7 +752,7 @@ export const getAICropSchedule = async (
 export const getAgriMetaExplanation = async (query: string) => {
 	const response = await generateContentWithFallback({
 		model: "gemini-2.0-flash",
-		contents: `Explain Krishi AI logic for: ${query}. Mention BARI/BRRI data usage.`,
+		contents: `Explain কৃষি প্রজ্ঞা advisory logic for: ${query}. Mention how BARI/BRRI research and trusted agricultural sources inform the guidance.`,
 		config: { tools: [{ googleSearch: {} }] },
 	});
 	return response.text;
