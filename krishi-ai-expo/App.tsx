@@ -74,7 +74,7 @@ function OfflineScreen({ onRetry }: { onRetry: () => void }) {
       <Text style={styles.offlineTitle}>ইন্টারনেট সংযোগ নেই</Text>
       <Text style={styles.offlineSubtitle}>No Internet Connection</Text>
       <Text style={styles.offlineMsg}>
-        কৃষি AI ব্যবহার করতে ইন্টারনেট সংযোগ প্রয়োজন।{'\n'}
+        কৃষি প্রজ্ঞা ব্যবহার করতে ইন্টারনেট সংযোগ প্রয়োজন।{'\n'}
         Please connect to the internet and try again.
       </Text>
       <TouchableOpacity style={styles.retryBtn} onPress={onRetry}>
@@ -227,7 +227,7 @@ export default function App() {
           // Allow camera and microphone in web content
           allowsAirPlayForMediaPlayback={true}
           originWhitelist={['https://*', 'http://*']}
-          userAgent="KrishiAI-Mobile/2.1 (React Native Expo)"
+          userAgent="KrishiProggya-Mobile/2.1 (React Native Expo)"
           onShouldStartLoadWithRequest={(request) => {
             // Keep navigation within the app
             return request.url.startsWith('https://') || request.url.startsWith('http://');
@@ -238,8 +238,8 @@ export default function App() {
           <View style={styles.loadingOverlay}>
             <View style={styles.loadingCard}>
               <Text style={styles.loadingEmoji}>🌿</Text>
-              <Text style={styles.loadingTitle}>কৃষি AI</Text>
-              <Text style={styles.loadingSubtitle}>Krishi AI: Smart Agri Ecosystem</Text>
+              <Text style={styles.loadingTitle}>কৃষি প্রজ্ঞা</Text>
+              <Text style={styles.loadingSubtitle}>Smart Agricultural Knowledge & Advisory</Text>
               <ActivityIndicator size="large" color="#0A8A1F" style={{ marginTop: 20 }} />
             </View>
           </View>
