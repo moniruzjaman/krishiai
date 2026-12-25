@@ -169,7 +169,7 @@ const ToolsHub: React.FC<ToolsHubProps> = ({ onNavigate, lang }) => {
          <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-10">
             <div className="text-center md:text-left space-y-4 max-w-lg">
                <h3 className="text-3xl font-black tracking-tight">{lang === 'bn' ? "সহায়তা প্রয়োজন?" : "Need Help?"}</h3>
-               <p className="text-slate-400 font-medium">{lang === 'bn' ? "আমাদের কৃষি এআই চ্যাটবট আপনার যেকোনো প্রশ্নের উত্তর দিতে প্রস্তুত।" : "Our Agri-AI Chatbot is ready to answer any specific question about your farm."}</p>
+               <p className="text-slate-400 font-medium">{lang === 'bn' ? "কৃষি প্রজ্ঞার স্মার্ট চ্যাট সহায়ক আপনার কৃষি-সংক্রান্ত প্রশ্নে ব্যবহারিক দিকনির্দেশনা দিতে প্রস্তুত।" : "Our Agri-AI Chatbot is ready to answer any specific question about your farm."}</p>
             </div>
             <button 
               onClick={() => onNavigate(View.CHAT)}
