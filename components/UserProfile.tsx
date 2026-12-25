@@ -224,7 +224,7 @@ const UserProfile: React.FC<UserProfileProps> = ({ user, onUpdateUser, onSaveRep
           </button>
           <div>
             <h1 className="text-4xl font-black text-slate-800 dark:text-white tracking-tighter leading-none">কমান্ড সেন্টার</h1>
-            <p className="text-[11px] font-black text-emerald-600 dark:text-emerald-400 uppercase tracking-[0.3em] mt-2">Krishi AI Official Dashboard</p>
+            <p className="text-[11px] font-black text-emerald-600 dark:text-emerald-400 uppercase tracking-[0.3em] mt-2">কৃষি প্রজ্ঞা • অফিসিয়াল ড্যাশবোর্ড</p>
           </div>
         </div>
         <div className="flex items-center gap-3">
