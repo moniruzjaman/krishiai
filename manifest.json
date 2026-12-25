@@ -1,24 +1,26 @@
 {
-  "short_name": "Krishi AI",
-  "name": "Krishi AI: Smart Agri Ecosystem",
-  "description": "বাংলাদেশের কৃষকদের জন্য এআই চালিত আধুনিক কৃষি সমাধান।",
+  "short_name": "কৃষি প্রজ্ঞা",
+  "name": "কৃষি প্রজ্ঞা — স্মার্ট কৃষি জ্ঞান ও পরামর্শ",
+  "description": "বাংলাদেশের কৃষকদের জন্য বিজ্ঞানভিত্তিক কৃষি জ্ঞান, ফসল পরামর্শ, রোগ শনাক্তকরণ ও স্মার্ট কৃষি সহায়তা।",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0B4D2A",
+  "background_color": "#000000",
+  "categories": [
+    "agriculture",
+    "education",
+    "utilities"
+  ],
   "icons": [
     {
-      "src": "/icon-192.svg",
-      "sizes": "192x192",
+      "src": "/brand-logo.svg",
+      "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any"
-    },
-    {
-      "src": "/icon-512.svg",
-      "sizes": "512x512",
-      "type": "image/svg+xml",
-      "purpose": "maskable"
+      "purpose": "any maskable"
     }
-  ],
-  "start_url": "/",
-  "display": "standalone",
-  "theme_color": "#0A8A1F",
-  "background_color": "#ffffff",
-  "orientation": "portrait"
+  ]
 }
