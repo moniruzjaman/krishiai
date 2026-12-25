@@ -1,7 +1,7 @@
 /**
  * Unified Search - Core TypeScript Interfaces
  * 
- * Type definitions for the Krishi AI unified search system.
+ * Type definitions for the কৃষি প্রজ্ঞা unified search system.
  * Supports agricultural queries, deployment troubleshooting, and market data.
  */
 
