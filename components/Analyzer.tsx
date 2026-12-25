@@ -1209,7 +1209,7 @@ const Analyzer: React.FC<AnalyzerProps> = ({
 
 										<div className="space-y-3">
 											<p className="italic text-slate-700 font-medium">
-												{result.officialSource || "Krishi AI Analysis System"}
+												{result.officialSource || "কৃষি প্রজ্ঞা বিশ্লেষণ ব্যবস্থা"}
 											</p>
 
 											{/* Crop-specific attribution */}
