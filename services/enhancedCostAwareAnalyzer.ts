@@ -70,7 +70,7 @@ export class EnhancedCostAwareAnalyzer {
       management: lang === 'bn'
         ? "দয়া করে আপনার স্থানীয় কৃষি প্রসারণ অফিসের সাথে যোগাযোগ করুন। আপনি এখানে ছবি আপলোড করতে পারেন এবং পরে আবার চেষ্টা করতে পারেন।"
         : "Please contact your local agricultural extension office. You can upload images here and try again later.",
-      source: "Krishi AI Enhanced Fallback System",
+      source: "কৃষি প্রজ্ঞা সহায়ক বিশ্লেষণ ব্যবস্থা",
       audioBase64: null,
       groundingChunks: []
     };
