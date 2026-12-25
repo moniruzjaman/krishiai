@@ -161,7 +161,7 @@ export const MissionSection: React.FC = () => (
       </div>
       <h2 className="text-5xl md:text-7xl font-black text-slate-900 tracking-tighter leading-[0.9]">টেকসই প্রযুক্তিতে<br/><span className="bg-gradient-to-r from-emerald-600 to-green-800 bg-clip-text text-transparent">স্মার্ট কৃষি বিপ্লব ২০২৫</span></h2>
       <p className="text-xl text-slate-500 font-medium leading-relaxed max-w-3xl mx-auto">
-        Krishi AI-এর লক্ষ্য হলো ২০৫০ সালের মধ্যে লাভজনক এআই ও ডেটা সায়েন্স ব্যবহার করে উৎপাদনশীলতা বৃদ্ধি, 
+        কৃষি প্রজ্ঞার লক্ষ্য হলো ২০৫০ সালের মধ্যে লাভজনক এআই ও ডেটা সায়েন্স ব্যবহার করে উৎপাদনশীলতা বৃদ্ধি, 
         উপকরণের সর্বোচ্চ সঠিক ব্যবহার এবং চাষের খরচ কমিয়ে বাংলাদেশের প্রতিটি কৃষকের মুখে হাসি ফোটানো।
       </p>
       
