@@ -383,7 +383,7 @@ const AgriPodcast: React.FC<AgriPodcastProps> = ({
 									<span>Now Playing: Daily Briefing</span>
 								</div>
 								<h2 className="text-3xl md:text-4xl font-black tracking-tighter leading-tight mb-2">
-									কৃষি এআই পডকাস্ট
+									কৃষি প্রজ্ঞা পডকাস্ট
 								</h2>
 								<p className="text-sm font-bold text-emerald-400 uppercase tracking-[0.2em]">
 									Episode: AI Summary
